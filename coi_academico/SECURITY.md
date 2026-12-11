@@ -58,7 +58,7 @@ está implementado, lo que falta y cómo reportar problemas.
 ## 5. Cómo reportar una vulnerabilidad
 
 Si encuentras un problema de seguridad, **no lo publiques en un Issue abierto**. Escribe a:
-`[TU CORREO]` con una descripción y los pasos para reproducirlo.
+`nayeli.simon27@gmail.com` con una descripción y los pasos para reproducirlo.
 Es un proyecto escolar, así que la respuesta puede tardar unos días.
 
 ## 6. Uso responsable
